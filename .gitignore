@@ -3,3 +3,11 @@ package-lock.json
 temporary screenshots/
 index.v3-backup.html
 .DS_Store
+
+# secrets + local deps (added 2026-04-21)
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+temporary screenshots/
